@@ -7,8 +7,7 @@ import scipy as sc
 
 
 # Ladataan mittausdatatt
-acc = pd.read_csv("https://raw.githubusercontent.com/angesri/SMFProject/refs/heads/main/Data/Linear%20Acceleration%20Data.csv
-")
+acc = pd.read_csv("https://raw.githubusercontent.com/angesri/SMFProject/refs/heads/main/Data/Linear%20Acceleration%20Data.csv")
 gps = pd.read_csv("https://raw.githubusercontent.com/angesri/SMFProject/refs/heads/main/Data/Location%20Data.csv")
 
 # Suodatetaan GPS-data
